@@ -54,7 +54,7 @@
       ],
       "roomIdSuffix": "80210964",
       "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
-      "observedAt": "2026-12-03T21:49:09.977Z"
+      "observedAt": "2026-12-03T21:54:56.806Z"
     },
     "zepphhyyrr_": {
       "platform": "tiktok",
@@ -70,23 +70,23 @@
         "room:status_4"
       ],
       "roomIdSuffix": "63565845",
-      "observedAt": "2026-12-03T21:49:10.018Z"
+      "observedAt": "2026-12-03T21:54:56.813Z"
     },
     "mochprayog": {
       "platform": "tiktok",
       "target": "mochprayog",
       "classification": "error",
       "sourceOutcomes": [
-        "isLive:true",
+        "isLive:false",
         "roomId:present",
         "liveDetail:http_400",
         "roomInfo:api_error",
-        "composite:true",
+        "composite:false",
         "resolvedRoomId:present"
       ],
       "roomIdSuffix": "94999317",
       "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
-      "observedAt": "2026-12-03T21:49:09.980Z"
+      "observedAt": "2026-12-03T21:54:56.924Z"
     },
     "ayeyeeee1": {
       "platform": "tiktok",
@@ -99,7 +99,7 @@
         "resolvedRoomId:missing"
       ],
       "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
-      "observedAt": "2026-12-03T21:49:09.758Z"
+      "observedAt": "2026-12-03T21:54:57.017Z"
     },
     "someonedead97": {
       "platform": "tiktok",
@@ -115,7 +115,7 @@
         "room:status_4"
       ],
       "roomIdSuffix": "54629638",
-      "observedAt": "2026-12-03T21:49:09.999Z"
+      "observedAt": "2026-12-03T21:54:56.754Z"
     }
   },
   "deliveryErrors": {
