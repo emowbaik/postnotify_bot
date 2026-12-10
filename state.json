@@ -37,6 +37,14 @@
       "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
       "message": "TikTok live status could not be confirmed.",
       "firstSeenAt": "2026-12-03T18:45:21.563Z"
+    },
+    "tiktok:someonedead97": {
+      "fingerprint": "tiktok:someonedead97:TIKTOK_CONNECTOR_ERROR",
+      "platform": "tiktok",
+      "target": "someonedead97",
+      "errorCode": "TIKTOK_CONNECTOR_ERROR",
+      "message": "TikTok live check failed.",
+      "firstSeenAt": "2026-12-10T07:14:09.093Z"
     }
   },
   "detectorDiagnostics": {
@@ -47,14 +55,14 @@
       "sourceOutcomes": [
         "isLive:false",
         "roomId:present",
-        "roomInfo:api_error",
         "liveDetail:http_400",
+        "roomInfo:api_error",
         "composite:false",
         "resolvedRoomId:present"
       ],
       "roomIdSuffix": "80210964",
       "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
-      "observedAt": "2026-12-10T07:08:39.173Z"
+      "observedAt": "2026-12-10T07:14:08.462Z"
     },
     "zepphhyyrr_": {
       "platform": "tiktok",
@@ -70,7 +78,7 @@
         "room:status_4"
       ],
       "roomIdSuffix": "63565845",
-      "observedAt": "2026-12-10T07:08:38.830Z"
+      "observedAt": "2026-12-10T07:14:08.462Z"
     },
     "mochprayog": {
       "platform": "tiktok",
@@ -86,7 +94,7 @@
       ],
       "roomIdSuffix": "94999317",
       "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
-      "observedAt": "2026-12-10T07:08:38.883Z"
+      "observedAt": "2026-12-10T07:14:08.454Z"
     },
     "ayeyeeee1": {
       "platform": "tiktok",
@@ -99,23 +107,20 @@
         "resolvedRoomId:missing"
       ],
       "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
-      "observedAt": "2026-12-10T07:08:38.769Z"
+      "observedAt": "2026-12-10T07:14:08.198Z"
     },
     "someonedead97": {
       "platform": "tiktok",
       "target": "someonedead97",
-      "classification": "offline",
+      "classification": "error",
       "sourceOutcomes": [
-        "isLive:false",
-        "roomId:present",
-        "liveDetail:http_400",
-        "roomInfo:ok",
-        "composite:false",
-        "resolvedRoomId:present",
-        "room:status_4"
+        "isLive:error",
+        "roomId:error",
+        "composite:error",
+        "resolvedRoomId:missing"
       ],
-      "roomIdSuffix": "97687572",
-      "observedAt": "2026-12-10T07:08:38.849Z"
+      "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
+      "observedAt": "2026-12-10T07:14:08.183Z"
     }
   },
   "deliveryErrors": {
