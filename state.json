@@ -36,29 +36,24 @@
       "errorCode": "TIKTOK_CONNECTOR_ERROR",
       "message": "TikTok live check failed.",
       "firstSeenAt": "2026-12-10T07:14:09.093Z"
-    },
-    "tiktok:kusugashiroo": {
-      "fingerprint": "tiktok:kusugashiroo:TIKTOK_STATUS_INCONCLUSIVE",
-      "platform": "tiktok",
-      "target": "kusugashiroo",
-      "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
-      "message": "TikTok live status could not be confirmed.",
-      "firstSeenAt": "2026-12-20T16:23:45.611Z"
     }
   },
   "detectorDiagnostics": {
     "kusugashiroo": {
       "platform": "tiktok",
       "target": "kusugashiroo",
-      "classification": "error",
+      "classification": "offline",
       "sourceOutcomes": [
         "isLive:false",
-        "roomId:error",
+        "roomId:present",
+        "liveDetail:http_400",
+        "roomInfo:ok",
         "composite:false",
-        "resolvedRoomId:missing"
+        "resolvedRoomId:present",
+        "room:status_4"
       ],
-      "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
-      "observedAt": "2026-12-20T16:23:44.649Z"
+      "roomIdSuffix": "90812692",
+      "observedAt": "2026-12-20T16:29:29.324Z"
     },
     "zepphhyyrr_": {
       "platform": "tiktok",
@@ -74,7 +69,7 @@
         "room:status_4"
       ],
       "roomIdSuffix": "63565845",
-      "observedAt": "2026-12-20T16:23:45.054Z"
+      "observedAt": "2026-12-20T16:29:29.324Z"
     },
     "mochprayog": {
       "platform": "tiktok",
@@ -90,7 +85,7 @@
       ],
       "roomIdSuffix": "94999317",
       "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
-      "observedAt": "2026-12-20T16:23:45.135Z"
+      "observedAt": "2026-12-20T16:29:29.320Z"
     },
     "ayeyeeee1": {
       "platform": "tiktok",
@@ -103,7 +98,7 @@
         "resolvedRoomId:missing"
       ],
       "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
-      "observedAt": "2026-12-20T16:23:44.713Z"
+      "observedAt": "2026-12-20T16:29:28.836Z"
     },
     "someonedead97": {
       "platform": "tiktok",
@@ -116,7 +111,7 @@
         "resolvedRoomId:missing"
       ],
       "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
-      "observedAt": "2026-12-20T16:23:44.564Z"
+      "observedAt": "2026-12-20T16:29:28.876Z"
     }
   },
   "deliveryErrors": {
