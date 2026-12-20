@@ -4,8 +4,7 @@
     "youtube:UC3ZhM0fDxU9bqqlwWRMHwuw:vYDZhkNuVnQ",
     "youtube:UCbbb5_EsXnluFbpfVFUSjZw:kn3wLBGp6XE",
     "youtube:UC5v2QgY2D5tlu8uws23MG4Q:SBzdOV3x1Fs",
-    "tiktok:mochprayog:7715144044094999317",
-    "tiktok:kusugashiroo:7721424245293304596"
+    "tiktok:mochprayog:7715144044094999317"
   ],
   "youtubeActiveVideos": {
     "UCckPYr9b_iVucz8ID1Q67sw": "Q1HirWHmyUY",
@@ -43,18 +42,18 @@
     "kusugashiroo": {
       "platform": "tiktok",
       "target": "kusugashiroo",
-      "classification": "live",
+      "classification": "offline",
       "sourceOutcomes": [
-        "isLive:true",
+        "isLive:false",
         "roomId:present",
         "liveDetail:http_400",
         "roomInfo:ok",
-        "composite:true",
+        "composite:false",
         "resolvedRoomId:present",
-        "room:status_2"
+        "room:status_4"
       ],
       "roomIdSuffix": "93304596",
-      "observedAt": "2026-12-20T17:48:49.328Z"
+      "observedAt": "2026-12-20T17:54:24.033Z"
     },
     "zepphhyyrr_": {
       "platform": "tiktok",
@@ -70,7 +69,7 @@
         "room:status_4"
       ],
       "roomIdSuffix": "63565845",
-      "observedAt": "2026-12-20T17:48:49.461Z"
+      "observedAt": "2026-12-20T17:54:23.844Z"
     },
     "mochprayog": {
       "platform": "tiktok",
@@ -86,7 +85,7 @@
       ],
       "roomIdSuffix": "94999317",
       "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
-      "observedAt": "2026-12-20T17:48:49.278Z"
+      "observedAt": "2026-12-20T17:54:24.037Z"
     },
     "ayeyeeee1": {
       "platform": "tiktok",
@@ -99,7 +98,7 @@
         "resolvedRoomId:missing"
       ],
       "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
-      "observedAt": "2026-12-20T17:48:48.975Z"
+      "observedAt": "2026-12-20T17:54:23.331Z"
     },
     "someonedead97": {
       "platform": "tiktok",
@@ -112,7 +111,7 @@
         "resolvedRoomId:missing"
       ],
       "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
-      "observedAt": "2026-12-20T17:48:49.004Z"
+      "observedAt": "2026-12-20T17:54:23.368Z"
     }
   },
   "deliveryErrors": {
