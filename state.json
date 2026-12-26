@@ -28,6 +28,14 @@
       "errorCode": "TIKTOK_CONNECTOR_ERROR",
       "message": "TikTok live check failed.",
       "firstSeenAt": "2026-12-10T07:14:09.093Z"
+    },
+    "tiktok:mochprayog": {
+      "fingerprint": "tiktok:mochprayog:TIKTOK_STATUS_INCONCLUSIVE",
+      "platform": "tiktok",
+      "target": "mochprayog",
+      "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
+      "message": "TikTok live status could not be confirmed.",
+      "firstSeenAt": "2026-12-26T23:15:22.606Z"
     }
   },
   "detectorDiagnostics": {
@@ -45,7 +53,7 @@
         "room:status_4"
       ],
       "roomIdSuffix": "93304596",
-      "observedAt": "2026-12-26T23:09:32.804Z"
+      "observedAt": "2026-12-26T23:15:21.883Z"
     },
     "zepphhyyrr_": {
       "platform": "tiktok",
@@ -61,23 +69,23 @@
         "room:status_4"
       ],
       "roomIdSuffix": "63565845",
-      "observedAt": "2026-12-26T23:09:32.846Z"
+      "observedAt": "2026-12-26T23:15:21.934Z"
     },
     "mochprayog": {
       "platform": "tiktok",
       "target": "mochprayog",
-      "classification": "live",
+      "classification": "error",
       "sourceOutcomes": [
         "isLive:true",
         "roomId:present",
         "liveDetail:http_400",
-        "roomInfo:ok",
+        "roomInfo:api_error",
         "composite:true",
-        "resolvedRoomId:present",
-        "room:status_2"
+        "resolvedRoomId:present"
       ],
       "roomIdSuffix": "10206470",
-      "observedAt": "2026-12-26T23:09:32.734Z"
+      "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
+      "observedAt": "2026-12-26T23:15:21.837Z"
     },
     "ayeyeeee1": {
       "platform": "tiktok",
@@ -90,7 +98,7 @@
         "resolvedRoomId:missing"
       ],
       "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
-      "observedAt": "2026-12-26T23:09:32.382Z"
+      "observedAt": "2026-12-26T23:15:21.437Z"
     },
     "someonedead97": {
       "platform": "tiktok",
@@ -103,7 +111,7 @@
         "resolvedRoomId:missing"
       ],
       "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
-      "observedAt": "2026-12-26T23:09:32.542Z"
+      "observedAt": "2026-12-26T23:15:21.551Z"
     }
   },
   "deliveryErrors": {
