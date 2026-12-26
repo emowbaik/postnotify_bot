@@ -4,7 +4,7 @@
     "youtube:UC3ZhM0fDxU9bqqlwWRMHwuw:vYDZhkNuVnQ",
     "youtube:UCbbb5_EsXnluFbpfVFUSjZw:kn3wLBGp6XE",
     "youtube:UC5v2QgY2D5tlu8uws23MG4Q:SBzdOV3x1Fs",
-    "tiktok:mochprayog:7715144044094999317"
+    "tiktok:mochprayog:7723746663810206470"
   ],
   "youtubeActiveVideos": {
     "UCckPYr9b_iVucz8ID1Q67sw": "Q1HirWHmyUY",
@@ -20,14 +20,6 @@
       "errorCode": "TIKTOK_CONNECTOR_ERROR",
       "message": "TikTok live check failed.",
       "firstSeenAt": "2026-11-06T05:15:35.147Z"
-    },
-    "tiktok:mochprayog": {
-      "fingerprint": "tiktok:mochprayog:TIKTOK_STATUS_INCONCLUSIVE",
-      "platform": "tiktok",
-      "target": "mochprayog",
-      "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
-      "message": "TikTok live status could not be confirmed.",
-      "firstSeenAt": "2026-12-21T14:08:00.273Z"
     },
     "tiktok:someonedead97": {
       "fingerprint": "tiktok:someonedead97:TIKTOK_CONNECTOR_ERROR",
@@ -53,7 +45,7 @@
         "room:status_4"
       ],
       "roomIdSuffix": "93304596",
-      "observedAt": "2026-12-26T22:41:39.045Z"
+      "observedAt": "2026-12-26T22:47:13.537Z"
     },
     "zepphhyyrr_": {
       "platform": "tiktok",
@@ -69,23 +61,23 @@
         "room:status_4"
       ],
       "roomIdSuffix": "63565845",
-      "observedAt": "2026-12-26T22:41:39.106Z"
+      "observedAt": "2026-12-26T22:47:13.607Z"
     },
     "mochprayog": {
       "platform": "tiktok",
       "target": "mochprayog",
-      "classification": "error",
+      "classification": "live",
       "sourceOutcomes": [
-        "isLive:false",
+        "isLive:true",
         "roomId:present",
         "liveDetail:http_400",
-        "roomInfo:api_error",
-        "composite:false",
-        "resolvedRoomId:present"
+        "roomInfo:ok",
+        "composite:true",
+        "resolvedRoomId:present",
+        "room:status_2"
       ],
-      "roomIdSuffix": "94999317",
-      "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
-      "observedAt": "2026-12-26T22:41:38.991Z"
+      "roomIdSuffix": "10206470",
+      "observedAt": "2026-12-26T22:47:13.535Z"
     },
     "ayeyeeee1": {
       "platform": "tiktok",
@@ -98,7 +90,7 @@
         "resolvedRoomId:missing"
       ],
       "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
-      "observedAt": "2026-12-26T22:41:38.840Z"
+      "observedAt": "2026-12-26T22:47:13.249Z"
     },
     "someonedead97": {
       "platform": "tiktok",
@@ -111,7 +103,7 @@
         "resolvedRoomId:missing"
       ],
       "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
-      "observedAt": "2026-12-26T22:41:38.864Z"
+      "observedAt": "2026-12-26T22:47:13.221Z"
     }
   },
   "deliveryErrors": {
