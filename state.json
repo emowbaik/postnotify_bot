@@ -30,69 +30,62 @@
       "firstSeenAt": "2026-12-10T07:14:09.093Z"
     },
     "tiktok:mochprayog": {
-      "fingerprint": "tiktok:mochprayog:TIKTOK_CONNECTOR_ERROR",
+      "fingerprint": "tiktok:mochprayog:TIKTOK_STATUS_INCONCLUSIVE",
       "platform": "tiktok",
       "target": "mochprayog",
-      "errorCode": "TIKTOK_CONNECTOR_ERROR",
-      "message": "TikTok live check failed.",
-      "firstSeenAt": "2026-12-28T09:09:09.750Z"
-    },
-    "tiktok:kusugashiroo": {
-      "fingerprint": "tiktok:kusugashiroo:TIKTOK_CONNECTOR_ERROR",
-      "platform": "tiktok",
-      "target": "kusugashiroo",
-      "errorCode": "TIKTOK_CONNECTOR_ERROR",
-      "message": "TikTok live check failed.",
-      "firstSeenAt": "2026-12-28T09:09:09.389Z"
-    },
-    "tiktok:zepphhyyrr_": {
-      "fingerprint": "tiktok:zepphhyyrr_:TIKTOK_CONNECTOR_ERROR",
-      "platform": "tiktok",
-      "target": "zepphhyyrr_",
-      "errorCode": "TIKTOK_CONNECTOR_ERROR",
-      "message": "TikTok live check failed.",
-      "firstSeenAt": "2026-12-28T09:09:10.265Z"
+      "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
+      "message": "TikTok live status could not be confirmed.",
+      "firstSeenAt": "2026-12-28T09:14:55.984Z"
     }
   },
   "detectorDiagnostics": {
     "kusugashiroo": {
       "platform": "tiktok",
       "target": "kusugashiroo",
-      "classification": "error",
+      "classification": "offline",
       "sourceOutcomes": [
-        "isLive:error",
-        "roomId:error",
-        "composite:error",
-        "resolvedRoomId:missing"
+        "isLive:false",
+        "roomId:present",
+        "liveDetail:http_400",
+        "roomInfo:ok",
+        "composite:false",
+        "resolvedRoomId:present",
+        "room:status_4"
       ],
-      "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
-      "observedAt": "2026-12-28T09:09:08.763Z"
+      "roomIdSuffix": "93304596",
+      "observedAt": "2026-12-28T09:14:55.310Z"
     },
     "zepphhyyrr_": {
       "platform": "tiktok",
       "target": "zepphhyyrr_",
-      "classification": "error",
+      "classification": "offline",
       "sourceOutcomes": [
-        "isLive:error",
-        "roomId:error",
-        "composite:error",
-        "resolvedRoomId:missing"
+        "isLive:false",
+        "roomId:present",
+        "liveDetail:http_400",
+        "roomInfo:ok",
+        "composite:false",
+        "resolvedRoomId:present",
+        "room:status_4"
       ],
-      "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
-      "observedAt": "2026-12-28T09:09:08.792Z"
+      "roomIdSuffix": "63565845",
+      "observedAt": "2026-12-28T09:14:55.396Z"
     },
     "mochprayog": {
       "platform": "tiktok",
       "target": "mochprayog",
       "classification": "error",
       "sourceOutcomes": [
-        "isLive:error",
-        "roomId:error",
-        "composite:error",
-        "resolvedRoomId:missing"
+        "isLive:false",
+        "roomId:present",
+        "liveDetail:http_400",
+        "roomInfo:api_error",
+        "composite:false",
+        "resolvedRoomId:present"
       ],
+      "roomIdSuffix": "10206470",
       "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
-      "observedAt": "2026-12-28T09:09:08.765Z"
+      "observedAt": "2026-12-28T09:14:55.313Z"
     },
     "ayeyeeee1": {
       "platform": "tiktok",
@@ -105,7 +98,7 @@
         "resolvedRoomId:missing"
       ],
       "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
-      "observedAt": "2026-12-28T09:09:08.766Z"
+      "observedAt": "2026-12-28T09:14:54.932Z"
     },
     "someonedead97": {
       "platform": "tiktok",
@@ -118,7 +111,7 @@
         "resolvedRoomId:missing"
       ],
       "errorCode": "TIKTOK_STATUS_INCONCLUSIVE",
-      "observedAt": "2026-12-28T09:09:08.770Z"
+      "observedAt": "2026-12-28T09:14:54.867Z"
     }
   },
   "deliveryErrors": {
